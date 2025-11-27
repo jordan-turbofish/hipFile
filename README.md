@@ -1,5 +1,8 @@
 # hipFile
 
+<img width="343" height="43" alt="image" src="https://github.com/user-attachments/assets/899e5f08-9a04-4ce8-93f4-6cfc3b81ff57" />
+<img width="343" height="49" alt="ais" src="https://github.com/user-attachments/assets/ecfde9ee-39fd-4181-9ad6-4ff872c18734" />
+
 > [!CAUTION] 
 > This release is an *early-access* software technology preview. Running production workloads is *not* recommended.
 
